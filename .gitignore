@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# PyCharm
+.idea/
+
+# Generated files
+aruco_markers/
+aruco_page_*.png
+calibration_images/
+*.npz
